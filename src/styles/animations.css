@@ -1,0 +1,97 @@
+/* Subtle Photographic Framing & Gallery Transitions */
+.photo-frame-hover img {
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1), filter 0.5s ease;
+}
+
+.photo-frame-hover:hover img {
+  transform: scale(1.03);
+}
+
+@keyframes heroPanelFade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-panel-reveal {
+  animation: heroPanelFade 0.85s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Contact sheet sprocket / film border texture */
+.contact-sheet-strip {
+  background-color: var(--color-contact-sheet-grey);
+  border-top: 1px solid var(--color-exhibition-border);
+  border-bottom: 1px solid var(--color-exhibition-border);
+}
+
+/* Viewfinder corner marks */
+.viewfinder-corners {
+  position: relative;
+}
+
+.viewfinder-corners::before,
+.viewfinder-corners::after {
+  content: '';
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  pointer-events: none;
+  border-color: rgba(237, 237, 239, 0.38);
+}
+
+.viewfinder-corners::before {
+  top: 8px;
+  left: 8px;
+  border-top: 1px solid;
+  border-left: 1px solid;
+}
+
+.viewfinder-corners::after {
+  bottom: 8px;
+  right: 8px;
+  border-bottom: 1px solid;
+  border-right: 1px solid;
+}
+
+/* Accessible Editing Comparison Range Slider */
+.comparison-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  background: transparent;
+  cursor: ew-resize;
+}
+
+.comparison-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--color-signal-orange);
+  border: 2px solid var(--color-exhibition-black);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+}
+
+.comparison-range::-moz-range-thumb {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--color-signal-orange);
+  border: 2px solid var(--color-exhibition-black);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .photo-frame-hover:hover img {
+    transform: none;
+  }
+  .hero-panel-reveal {
+    animation: none;
+  }
+}

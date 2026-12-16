@@ -1,0 +1,44 @@
+.developer-credit-bar {
+  background-color: var(--color-absolute-black);
+  border-top: 1px solid var(--color-exhibition-border);
+  padding: 18px 16px;
+}
+
+.developer-credit-line {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.38em;
+  white-space: nowrap;
+  font-family: var(--font-sans);
+  font-size: clamp(0.78rem, 1.4vw, 0.92rem);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.developer-credit-prefix {
+  color: var(--color-muted-silver);
+}
+
+.developer-credit-link {
+  color: #22C8F4;
+  background-image: var(--legendary-one-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 2px;
+  padding: 2px 3px;
+  transition: filter 0.25s ease, transform 0.25s ease;
+}
+
+.developer-credit-link:hover {
+  filter: brightness(1.12);
+}
+
+.developer-credit-link:focus-visible {
+  outline: 2px solid #22C8F4;
+  outline-offset: 3px;
+  -webkit-text-fill-color: #22C8F4;
+}

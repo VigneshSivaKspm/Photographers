@@ -1,0 +1,111 @@
+export const BRAND_CONFIG = {
+  businessName: 'LEO Studios',
+  shortDescriptor: 'Photography & Visual Stories',
+  tagline: 'Every Frame. A Story Forever.',
+  creativeDirection: 'Beyond the Frame — A Living Photographic Exhibition',
+  industry:
+    'Professional Photography, Wedding Photography, Cinematography, Portrait Photography, Commercial Photography, Product Photography and Creative Visual Storytelling',
+  targetMarket: 'India (primarily Tamil Nadu)',
+  demonstrationStatus: 'Frontend-only static photography studio demonstration',
+  logo: {
+    localPath: '/assets/branding/logo.png',
+    remoteUrl: 'https://www.legendaryone.in/logo.png',
+    alt: 'LEO Studios official emblem',
+  },
+  contact: {
+    location: 'Coimbatore, Tamil Nadu, India',
+    addressNote: 'Full studio address to be provided by the client.',
+    phone: '+91 XXXXX XXXXX',
+    generalEmail: 'hello@leostudios.example',
+    weddingsEmail: 'weddings@leostudios.example',
+    commercialEmail: 'commercial@leostudios.example',
+    creativeEmail: 'creative@leostudios.example',
+    hours: {
+      weekdays: 'Monday – Saturday: 9:00 AM–7:00 PM',
+      sunday: 'Sunday: Illustrative appointment-based studio consultation concept.',
+      note: 'These are fictional office-hour examples, not actual session availability.',
+    },
+  },
+  developer: {
+    prefix: 'Crafted By',
+    name: 'Legendary One',
+    url: 'https://www.legendaryone.in/',
+  },
+  socialPlaceholders: [
+    { id: 'instagram', label: 'Instagram', note: 'Demonstration placeholder — no external account linked' },
+    { id: 'facebook', label: 'Facebook', note: 'Demonstration placeholder — no external account linked' },
+    { id: 'youtube', label: 'YouTube', note: 'Demonstration placeholder — no external account linked' },
+    { id: 'pinterest', label: 'Pinterest', note: 'Demonstration placeholder — no external account linked' },
+    { id: 'behance', label: 'Behance', note: 'Demonstration placeholder — no external account linked' },
+    { id: 'linkedin', label: 'LinkedIn', note: 'Demonstration placeholder — no external account linked' },
+  ],
+  navigation: {
+    primary: [
+      { id: 'work', label: 'Work', href: '#visual-archive', hasDropdown: true },
+      { id: 'services', label: 'Services', href: '#services', hasDropdown: true },
+      { id: 'studio', label: 'Studio', href: '#manifesto', hasDropdown: false },
+      { id: 'films', label: 'Films', href: '#cinematic-films', hasDropdown: false },
+      { id: 'journal', label: 'Journal', href: '#journal', hasDropdown: false },
+    ],
+    workDropdown: [
+      { label: 'Weddings', href: '#wedding-photography', filter: 'Weddings' },
+      { label: 'Couples', href: '#couple-photography', filter: 'Couples' },
+      { label: 'Portraits', href: '#portrait-photography', filter: 'Portraits' },
+      { label: 'Fashion', href: '#fashion-photography', filter: 'Fashion' },
+      { label: 'Products', href: '#product-photography', filter: 'Products' },
+      { label: 'Food', href: '#food-photography', filter: 'Food' },
+      { label: 'Architecture', href: '#architecture-photography', filter: 'Architecture' },
+      { label: 'Commercial', href: '#commercial-photography', filter: 'Commercial' },
+      { label: 'Events', href: '#documentary-photography', filter: 'Documentary' },
+      { label: 'Documentary', href: '#documentary-photography', filter: 'Documentary' },
+    ],
+    servicesDropdown: [
+      { label: 'Wedding Photography', href: '#services', serviceId: 'srv-wedding' },
+      { label: 'Cinematography', href: '#services', serviceId: 'srv-cinema' },
+      { label: 'Portrait Photography', href: '#services', serviceId: 'srv-portrait' },
+      { label: 'Commercial Photography', href: '#services', serviceId: 'srv-corporate' },
+      { label: 'Product Photography', href: '#services', serviceId: 'srv-product' },
+      { label: 'Fashion Photography', href: '#services', serviceId: 'srv-fashion' },
+      { label: 'Event Photography', href: '#services', serviceId: 'srv-event' },
+      { label: 'Family Photography', href: '#services', serviceId: 'srv-family' },
+    ],
+    quickFooter: [
+      { label: 'Home', href: '#hero' },
+      { label: 'Selected Work', href: '#selected-works' },
+      { label: 'Studio', href: '#manifesto' },
+      { label: 'Photography Services', href: '#services' },
+      { label: 'Visual Archive', href: '#visual-archive' },
+      { label: 'Cinematic Films', href: '#cinematic-films' },
+      { label: 'Style Laboratory', href: '#style-laboratory' },
+      { label: 'Journal', href: '#journal' },
+      { label: 'Gallery', href: '#complete-gallery' },
+      { label: 'Contact', href: '#contact' },
+    ],
+    resourceFooter: [
+      { label: 'Photography Style Laboratory', href: '#style-laboratory' },
+      { label: 'Lighting Explorer', href: '#lighting-explorer' },
+      { label: 'Editing Comparison', href: '#editing-comparison' },
+      { label: 'Photography Workflow', href: '#workflow' },
+      { label: 'Studio Environment', href: '#equipment-studio' },
+      { label: 'Photography Albums', href: '#albums-prints' },
+      { label: 'Photography Packages', href: '#packages' },
+      { label: 'Deliverables Guide', href: '#deliverables-guide' },
+      { label: 'Image Privacy and Licensing', href: '#privacy-licensing' },
+      { label: 'Frequently Asked Questions', href: '#faq' },
+    ],
+  },
+  disclaimers: {
+    master:
+      'LEO Studios is a fictional photography studio website created solely for portfolio and demonstration purposes. All photography services, project portfolios, prices, coverage periods, deliverables, team profiles, equipment concepts, facilities, testimonials and contact information are illustrative. No actual photography operations, client assignments, professional bookings, commercial licensing agreements or verified studio capabilities are represented.',
+    imageNotice:
+      'Representative photographic assets remain subject to their respective usage permissions. Displayed photographs must not be assumed to represent actual LEO Studios clients or completed assignments.',
+    portfolio:
+      'All projects displayed are fictional photographic concepts created solely for demonstration. They are not verified client assignments, commissioned campaigns or evidence of completed professional photography work.',
+    pricing:
+      'All displayed prices, photography coverage periods, edited image counts, film durations and package inclusions are fictional demonstration examples. Actual photography costs depend on the agreed creative scope, locations, staffing, equipment, travel, editing, commercial licensing, album production, taxes and other arrangements. These prices do not represent actual commercial offers.',
+    consultationHeader:
+      'Photography enquiry preview only. No real booking, appointment or payment service is available.',
+    consultationSubmit:
+      'This is a photography studio website demonstration. No personal information has been collected, no enquiry has been submitted, no photography session has been booked and no commercial quotation has been issued.',
+  },
+};
